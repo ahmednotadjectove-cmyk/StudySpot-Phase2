@@ -42,17 +42,17 @@ Send JSON for POST and PUT. A space requires name, area, location, description, 
 
 ## Team
 
-Replace these seven rows with each member's actual full name, university student ID and main contribution before submission.
+Main contributions are awaiting confirmation from the team.
 
 | Member | Full name | Student ID | Main contribution |
 | --- | --- | --- | --- |
-| 1 | To fill | To fill | To fill |
-| 2 | To fill | To fill | To fill |
-| 3 | To fill | To fill | To fill |
-| 4 | To fill | To fill | To fill |
-| 5 | To fill | To fill | To fill |
-| 6 | To fill | To fill | To fill |
-| 7 | To fill | To fill | To fill |
+| 1 | أحمد عبد المقصود حسن | 2401243911 | Pending confirmation |
+| 2 | محمد عزت عبد اللطيف | 2401246843 | Pending confirmation |
+| 3 | سيف الدين اسلام السيد عبدالحكيم | 2406242150 | Pending confirmation |
+| 4 | عبدالرحمن يسري عبدالباقي | 22010364 | Pending confirmation |
+| 5 | مازن السيد عبد الغفار | 2401248402 | Pending confirmation |
+| 6 | يوسف احمد صلاح الدين | 2102146 | Pending confirmation |
+| 7 | شاهين انور حسن | 2406241829 | Pending confirmation |
 
 ## Screenshots
 
