@@ -1,0 +1,12 @@
+{
+  "name": "studyspot-backend",
+  "private": true,
+  "scripts": {
+    "seed": "node --env-file-if-exists=.env seed.js",
+    "dev": "node --env-file-if-exists=.env server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.19.0"
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage Spaces | StudySpot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="api.js"></script>
+  <script defer src="manage.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>StudySpot</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="spaces.html">Browse Spaces</a>
+    <a href="bookings.html">My Bookings</a>
+  <a href="manage.html" aria-current="page">Manage Spaces</a>
+  </nav>
+</div></header>
+<main class="shell section" id="main">
+  <h1>Manage Study Spaces</h1>
+  <p class="intro">Choose a space to edit or enter a new listing.</p>
+  <label>Listing<select id="selection"><option value="">New space</option></select></label>
+  <form id="manage-form" class="panel">
+    <label>Space name<input name="name" type="text" required></label>
+    <label>Area<input name="area" type="text" required></label>
+    <label>Street or landmark<input name="location" type="text" required></label>
+    <label>Description<input name="description" type="text" required></label>
+    <label>Hourly price (EGP)<input name="price" type="number" min="1" max="10000" step="any" required></label>
+    <label>Photo description<input name="alt" type="text" required></label>
+    <label>Amenities (comma separated)<input name="amenities" type="text" required></label>
+    <label>Photo<select name="photo"><option value="assets/shoreline.jpg">shoreline</option><option value="assets/margin.jpg">margin</option><option value="assets/tramline.jpg">tramline</option><option value="assets/courtyard.jpg">courtyard</option><option value="assets/hero.jpg">hero</option></select></label>
+    <button class="button" type="submit">Save space</button>
+    <button class="button secondary" id="remove" type="button" disabled>Delete space</button>
+  </form>
+  <p id="status" role="status"></p>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="index.html">StudySpot</a><p>Alexandria, Egypt</p><a href="bookings.html">My Bookings</a></div></footer>
+</body>
+</html>

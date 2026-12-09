@@ -1,0 +1,11 @@
+{
+  "name": "studyspot-phase2",
+  "private": true,
+  "workspaces": [
+    "backend"
+  ],
+  "scripts": {
+    "seed": "npm run seed --workspace backend",
+    "dev": "npm run dev --workspace backend"
+  }
+}

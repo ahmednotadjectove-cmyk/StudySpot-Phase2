@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Bookings | StudySpot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="api.js"></script>
+  <script defer src="directory.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>StudySpot</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="spaces.html">Browse Spaces</a>
+    <a href="bookings.html" aria-current="page">My Bookings</a>
+    <a href="manage.html">Manage Spaces</a>
+  </nav>
+</div></header>
+<main class="shell section" id="main">
+  <p class="eyebrow">Your study sessions</p>
+  <h1>My Bookings</h1>
+  <p class="intro">View or cancel the sessions you booked in this browser.</p>
+  <p id="booking-feedback" role="status"></p>
+  <section class="panel empty" id="empty-bookings" hidden>
+    <h2>No bookings yet</h2>
+    <p>Choose a study space and reserve an hour to get started.</p>
+    <a class="button" href="spaces.html">Browse Study Spaces</a>
+  </section>
+  <div class="booking-list" id="booking-list"></div>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="index.html">StudySpot</a><p>Alexandria, Egypt</p><a href="bookings.html">My Bookings</a></div></footer>
+</body>
+</html>

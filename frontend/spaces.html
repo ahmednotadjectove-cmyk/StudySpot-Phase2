@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse Study Spaces | StudySpot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="api.js"></script>
+  <script defer src="directory.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>StudySpot</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="spaces.html" aria-current="page">Browse Spaces</a>
+    <a href="bookings.html">My Bookings</a>
+    <a href="manage.html">Manage Spaces</a>
+  </nav>
+</div></header>
+<main class="shell section" id="main">
+  <p class="eyebrow">Explore Alexandria</p>
+  <h1>Browse Study Spaces</h1>
+  <p class="intro">Find a desk or group room that fits your schedule and budget.</p>
+  <form class="panel filters" id="filters" role="search">
+    <label>Space name<input id="name" type="search" placeholder="Search by name"></label>
+    <div class="field">
+      <label for="area">Area</label>
+      <select id="area"><option value="">All areas</option></select>
+    </div>
+    <label>Max hourly price (EGP)<input id="price" type="number" min="0" step="1" placeholder="Any price"></label>
+    <button class="button secondary" type="reset">Clear filters</button>
+  </form>
+  <p class="result-count" id="result-count" role="status"></p>
+  <div class="cards" id="space-list"></div>
+  <section class="panel empty" id="no-spaces" hidden><h2>No matching spaces</h2><p>Try a different name, area, or price.</p></section>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="index.html">StudySpot</a><p>Alexandria, Egypt</p><a href="bookings.html">My Bookings</a></div></footer>
+</body>
+</html>

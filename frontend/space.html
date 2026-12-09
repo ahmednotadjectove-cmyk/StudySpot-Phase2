@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Details | StudySpot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="api.js"></script>
+  <script defer src="directory.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>StudySpot</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="spaces.html">Browse Spaces</a>
+    <a href="bookings.html">My Bookings</a>
+    <a href="manage.html">Manage Spaces</a>
+  </nav>
+</div></header>
+<main class="shell section" id="main">
+  <a class="back-link" href="spaces.html">Browse Study Spaces</a>
+  <section class="panel empty" id="missing-space" hidden>
+    <h1>Study space unavailable</h1>
+    <p>This link does not identify a study space. Browse the directory to choose one.</p>
+    <a class="button" href="spaces.html">Browse Study Spaces</a>
+  </section>
+  <div class="details" id="details" hidden>
+    <article>
+      <p class="eyebrow" id="space-area"></p>
+      <h1 id="space-name"></h1>
+      <img class="detail-image" id="space-image" alt="">
+      <h2>About this space</h2>
+      <p id="space-description"></p>
+      <h2>Location</h2>
+      <p id="space-location"></p>
+      <h2>Amenities</h2>
+      <ul class="tags" id="space-amenities"></ul>
+    </article>
+    <section class="panel booking-panel" aria-labelledby="booking-heading">
+      <h2 id="booking-heading">Book a study session</h2>
+      <p id="hourly-rate"></p>
+      <p class="muted">Sample availability. All times are local to Alexandria.</p>
+      <form id="booking-form">
+        <div class="field">
+          <label for="slot">One-hour slot</label>
+          <select id="slot" required></select>
+        </div>
+        <p class="total">Total <strong id="total">Select a slot</strong></p>
+        <button class="button" id="confirm-booking" type="submit" disabled>Confirm Booking</button>
+      </form>
+      <p id="booking-status" role="status"></p>
+      <a href="bookings.html" id="view-bookings" hidden>View My Bookings</a>
+    </section>
+  </div>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="index.html">StudySpot</a><p>Alexandria, Egypt</p><a href="bookings.html">My Bookings</a></div></footer>
+</body>
+</html>
