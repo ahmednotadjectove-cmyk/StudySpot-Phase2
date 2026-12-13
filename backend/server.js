@@ -5,6 +5,7 @@ const path = require("node:path");
 const connect = require("./db");
 const Space = require("./models/Space");
 const Booking = require("./models/Booking");
+const Review = require("./models/Review");
 const { sampleSlots } = require("./data");
 
 const app = express();
@@ -47,7 +48,10 @@ function spaceFields(body) {
 }
 
 app.param("id", (req, res, next, id) => { checkId(id); next(); });
-app.get("/api/reviews", (req, res) => res.json(require("./reviews")));
+app.get("/api/reviews", async (req, res) => {
+  const reviews = await Review.find().sort({ _id: 1 }).select("-_id -__v").lean();
+  res.json(reviews);
+});
 app.get("/api/spaces", async (req, res) => {
   const query = {};
   if (req.query.area) query.area = String(req.query.area);

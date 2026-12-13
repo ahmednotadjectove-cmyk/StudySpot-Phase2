@@ -20,7 +20,7 @@ Express serves both the frontend and API. The default database is `mongodb://127
 
 - `frontend/` contains plain HTML, CSS, JavaScript, local fonts and images. Pages use the browser Fetch API.
 - `backend/server.js` starts the Node.js/Express server and defines the routes. Mongoose models in `backend/models/` validate the documents and define indexes.
-- `backend/data.js` contains ten fictional study spaces and sample one-hour times. `backend/seed.js` inserts the starter spaces into MongoDB.
+- `backend/data.js` contains ten fictional study spaces and sample one-hour times. `backend/reviews.json` contains four starter reviews. Running `npm run seed` adds missing spaces and reviews to MongoDB and preserves existing edits.
 - The database stores the price and space name at booking time. A unique index protects each space/date/hour combination. The server generates dates using Alexandria local time. A browser cookie identifies the visitor for My Bookings and cancellation. Clearing cookies loses access to that browser's booking list.
 - `screenshots/` contains captures of the running application.
 
@@ -36,7 +36,7 @@ Express serves both the frontend and API. The default database is `mongodb://127
 | GET | /api/bookings | List booking records. Add ?mine=1 to select the current browser's bookings. |
 | POST | /api/bookings | Create a booking using spaceId, date and hour. The server determines the total. |
 | DELETE | /api/bookings/:id | Cancel a booking owned by the current visitor. |
-| GET | /api/reviews | Load the editorial testimonials shown by the Home carousel. |
+| GET | /api/reviews | Read the Home carousel reviews from MongoDB in ID order. |
 
 Send JSON for POST and PUT. A space requires name, area, location, description, price, amenities, photo and alt. The Manage form lists supported local images. Use the date and numeric hour returned by the details route when making a booking. Invalid input or malformed IDs return 400. Missing records return 404. Booking conflicts and deletion of a booked space return 409.
 

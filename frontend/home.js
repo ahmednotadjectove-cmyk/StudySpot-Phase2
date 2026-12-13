@@ -3,6 +3,10 @@ document.documentElement.dataset.theme = theme === "dark" ? "dark" : "light";
 
 async function setupReviews() {
   const reviews = await api("reviews");
+  if (!reviews.length) {
+    document.querySelector(".home-reviews").hidden = true;
+    return;
+  }
   const cards = document.querySelectorAll(".review");
   const reviewPages = document.querySelectorAll(".review-pages button");
   let reviewPage = 0;
