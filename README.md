@@ -49,10 +49,9 @@ Main contributions are awaiting confirmation from the team.
 | 1 | أحمد عبد المقصود حسن | 2401243911 | Pending confirmation |
 | 2 | محمد عزت عبد اللطيف | 2401246843 | Pending confirmation |
 | 3 | سيف الدين اسلام السيد عبدالحكيم | 2406242150 | Pending confirmation |
-| 4 | عبدالرحمن يسري عبدالباقي | 22010364 | Pending confirmation |
-| 5 | مازن السيد عبد الغفار | 2401248402 | Pending confirmation |
-| 6 | يوسف احمد صلاح الدين | 2102146 | Pending confirmation |
-| 7 | شاهين انور حسن | 2406241829 | Pending confirmation |
+| 4 | مازن السيد عبد الغفار | 2401248402 | Pending confirmation |
+| 5 | يوسف احمد صلاح الدين | 2102146 | Pending confirmation |
+| 6 | شاهين انور حسن | 2406241829 | Pending confirmation |
 
 ## Screenshots
 
