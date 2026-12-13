@@ -18,12 +18,18 @@ async function setupReviews() {
       } else {
         photo.removeAttribute("src");
       }
-      photo.hidden = !review.photo;
+      card.querySelector(".review-portrait").hidden = !review.photo;
       initials.textContent = review.initials || "";
       initials.hidden = !review.initials;
       const heading = card.querySelector("h3");
       const quote = card.querySelector("blockquote");
       heading.textContent = review.name;
+      const rating = card.querySelector(".review-rating");
+      rating.setAttribute("aria-label", review.rating + " out of 5 stars");
+      rating.querySelectorAll("svg").forEach((star, index) => {
+        star.classList.toggle("empty", index >= review.rating);
+        star.classList.toggle("half", index + 0.5 === review.rating);
+      });
       quote.textContent = review.quote;
       quote.lang = review.language || "en";
       quote.dir = "auto";

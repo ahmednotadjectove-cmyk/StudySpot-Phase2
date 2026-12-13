@@ -7,6 +7,7 @@ async function seed() {
   await connect();
   for (const { id, ...space } of spaces) {
     const _id = id.padStart(24, "0");
+    // Keep existing edits when the seed script runs again.
     await Space.updateOne({ _id }, { $setOnInsert: space }, { upsert: true, runValidators: true });
   }
   console.log("Seed complete. Total spaces:", await Space.countDocuments());

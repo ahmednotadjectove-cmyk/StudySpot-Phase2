@@ -93,6 +93,7 @@ app.post("/api/bookings", async (req, res) => {
   if (!availableDates().some(slot => slot.date === date && slot.hour === hour)) fail(400, "Choose an available one-hour slot.");
   const space = await Space.findById(spaceId);
   if (!space) fail(404, "Space not found.");
+  // Save the current rate so later price changes do not affect this booking.
   const booking = await Booking.create({ spaceId, spaceName: space.name, total: space.price, date, hour, visitor: req.visitor });
   res.status(201).json({ _id: booking._id, spaceName: booking.spaceName, date, hour, total: booking.total });
 });

@@ -114,14 +114,20 @@ button { color: inherit; font: inherit; cursor: pointer; }
 .review-controls .home-icon { width: 20px; height: 20px; stroke-width: 2.7; }
 .review-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; margin-top: 25px; }
 .review { position: relative; min-height: 229px; padding: 23px 45px 22px 119px; background: linear-gradient(125deg, #fff1, transparent, #0001), var(--review); }
-.review > img, .review-initials { position: absolute; left: 18px; top: 28px; width: 75px; height: 75px; border: 2px solid var(--ink); border-radius: 50%; box-shadow: 0 5px 8px #0003; }
+.review-portrait, .review-initials { position: absolute; left: 18px; top: 28px; width: 75px; height: 75px; border: 2px solid var(--ink); border-radius: 50%; box-shadow: 0 5px 8px #0003; }
 .review-initials { display: grid; place-items: center; background: var(--background); font-size: 22px; font-weight: 750; }
 .review > [hidden] { display: none; }
+.review-portrait { display: block; overflow: hidden; }
+.review-portrait img { height: 100%; }
+.review-portrait img[src$="ashraf.jpg"] { object-position: 56% center; }
+.review-portrait img[src$="bayoumi.jpg"] { transform: scale(1.65); transform-origin: 26% 10%; }
 .review h3 { margin: 2px 0 8px; font: 750 25px/1.3 Manrope, Arial, sans-serif; }
 .review-rating { display: flex; align-items: center; margin: 8px 0 21px; }
 .review-rating .home-icon { width: 15px; height: 15px; color: var(--gold); }
+.review-rating .empty { opacity: .25; }
+.review-rating .half { mask-image: linear-gradient(to right, black 50%, #0004 50%); }
 .review blockquote { font-size: 14px; line-height: 2.1; }
-.review blockquote[lang="ar"] { font: 16px/1.9 Tahoma, Arial, sans-serif; }
+.review blockquote[lang="ar"] { font: 16px/1.75 Tahoma, Arial, sans-serif; }
 .review-pages { display: flex; gap: 10px; justify-content: center; margin-top: 41px; }
 .review-pages button { width: 11px; height: 11px; border: 0; padding: 0; border-radius: 10px; background: var(--control); opacity: .22; }
 .review-pages button[aria-current] { width: 37px; opacity: 1; }
@@ -180,7 +186,7 @@ button { color: inherit; font: inherit; cursor: pointer; }
   .faq-image img { height: auto; aspect-ratio: 471 / 439; max-height: 440px; }
   .review-grid { gap: 16px; }
   .review { padding: 20px; }
-  .review > img, .review-initials { position: static; }
+  .review-portrait, .review-initials { position: static; }
   .home-locations { min-height: 0; margin-top: 65px; }
   .location-intro { min-height: 0; margin-inline: 24px; }
   .location-gallery { margin-top: 32px; height: clamp(260px, 64vw, 480px); }
