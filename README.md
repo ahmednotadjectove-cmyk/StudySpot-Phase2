@@ -42,16 +42,14 @@ Send JSON for POST and PUT. A space requires name, area, location, description, 
 
 ## Team
 
-Main contributions are awaiting confirmation from the team.
-
 | Member | Full name | Student ID | Main contribution |
 | --- | --- | --- | --- |
-| 1 | أحمد عبد المقصود حسن | 2401243911 | Pending confirmation |
-| 2 | محمد عزت عبد اللطيف | 2401246843 | Pending confirmation |
-| 3 | سيف الدين اسلام السيد عبدالحكيم | 2406242150 | Pending confirmation |
-| 4 | مازن السيد عبد الغفار | 2401248402 | Pending confirmation |
-| 5 | يوسف احمد صلاح الدين | 2102146 | Pending confirmation |
-| 6 | شاهين انور حسن | 2406241829 | Pending confirmation |
+| 1 | أحمد عبد المقصود حسن | 2401243911 | Booking form, slot selection, price preview and confirmation. Booking model, server-side pricing and duplicate prevention through a unique index. |
+| 2 | محمد عزت عبد اللطيف | 2401246843 | Home page testimonials, FAQ and featured spaces. Reviews API, space model, validation and database seeding. |
+| 3 | سيف الدين اسلام السيد عبدالحكيم | 2406242150 | Browse page, space cards, search and filters. New listing form and API routes for listing, filtering and creating spaces. |
+| 4 | مازن السيد عبد الغفار | 2401248402 | Space details, available time slots and listing edits. API routes for retrieving and updating individual spaces. |
+| 5 | يوسف احمد صلاح الدين | 2102146 | Responsive Home page layout based on Figma, light and dark themes, Express server setup, static file serving and MongoDB connection. |
+| 6 | شاهين انور حسن | 2406241829 | My Bookings page, visitor cookies, booking retrieval and cancellation. Space deletion and checks for existing bookings. |
 
 ## Screenshots
 
